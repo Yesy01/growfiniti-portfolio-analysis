@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Data outputs
+data/processed/
+outputs/
+
+# Confidential source transactions
+/data/raw/*.xlsx
+
+# OS junk
+.DS_Store
+
+# Envs
+.venv/
